@@ -1,0 +1,21 @@
+<!--
+  CLASS SCHEDULER — REFERENCE (original concept you provided)
+  ============================================================
+  Live integration is in index.html:
+    - Parent booking UI: search "CLASS SCHEDULER: PARENT BOOKING"
+    - Admin posting UI: search "CLASS SCHEDULER: ADMIN / TEACHER"
+    - Logic: search "CLASS SCHEDULER SYSTEM"
+
+  Differences from this standalone original:
+    - Uses TechTutor login roles (admin / parent) — no Learn2Code26 access code
+    - Stores data in Supabase table public.class_slots (not jsonblob)
+    - Live sync via Supabase Realtime (not 2s polling)
+    - Styled to match TechTutor (Plus Jakarta / indigo tokens)
+
+  Original behavior to preserve when editing:
+    - Admin creates slots: teacher, course/level, date, time, max seats
+    - Parents see available slots, filter by subject, book a seat with student name
+    - Capacity tracking; full classes disable booking
+    - Admin sees enrolled student list and can remove slots
+    - Courses: Python Basics L1/L2, Web Development L1/L2, AI & ML L1/L2
+-->
